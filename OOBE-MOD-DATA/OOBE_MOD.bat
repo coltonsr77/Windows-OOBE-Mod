@@ -1,6 +1,6 @@
 @echo off
 cls
-echo OOBE by coltonsr77 V1.4
+echo OOBE by coltonsr77 V1.5
 pause
 echo Make sure to check for updates on GitHub.
 pause
